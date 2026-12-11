@@ -1,0 +1,447 @@
+tierpark-badpyrmont.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+zoobitola.mk	HTTPError: HTTP Error 403: Forbidden
+zooatlanta.org	HTTPError: HTTP Error 403: Forbidden
+kulturzoo-hy.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+buenosaires.gob.ar	HTTPError: HTTP Error 403: Forbidden
+zoolabarben.com	HTTPError: HTTP Error 403: Forbidden
+aschersleben-zoo.de	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+mainz.de	HTTPError: HTTP Error 404: Not Found
+zoo-wuppertal.de	HTTPError: HTTP Error 403: Forbidden
+luisenpark.de	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+hkzbg.gov.hk	URLError: <urlopen error [Errno 2] No such file or directory>
+zoo-landau.de	TimeoutError: timed out
+zoo-hof.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+zgzoo.com	TimeoutError: timed out
+baer.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+cigoland.fr	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+wildundfreizeitpark.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+wildpark-donsbach.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+wildpark-poing.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+parquedecabarceno.com	HTTPError: HTTP Error 403: Forbidden
+punezoo.gov.in	RemoteDisconnected: Remote end closed connection without response
+reptilecentre.com.au	RemoteDisconnected: Remote end closed connection without response
+tierpark-essehof.de	HTTPError: HTTP Error 503: Service Unavailable
+qnzoo.ps	HTTPError: HTTP Error 500: Internal Server Error
+negevzoo.co.il	RemoteDisconnected: Remote end closed connection without response
+espacepourlavie.ca	HTTPError: HTTP Error 403: Forbidden
+zoo-attilly.fr	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+jerusalemzoo.org	HTTPError: HTTP Error 403: Forbidden
+clemetzoo.com	HTTPError: HTTP Error 403: Forbidden
+rigazoo.lv	HTTPError: HTTP Error 403: Forbidden
+aquariumrestaurants.com	HTTPError: HTTP Error 404: Not Found
+nationalzoo.gov.lk	TimeoutError: timed out
+butterflyhouse.org	TimeoutError: timed out
+rwsentosa.com	HTTPError: HTTP Error 404: Not Found
+waikikiaquarium.org	TimeoutError: timed out
+zooskopje.com.mk	URLError: <urlopen error [Errno 2] No such file or directory>
+skanesdjurpark.se	HTTPError: HTTP Error 403: Forbidden
+ragunanzoo.jakarta.go.id	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+territorywildlifepark.com.au	HTTPError: HTTP Error 403: Forbidden
+reptilienzoo.at	HTTPError: HTTP Error 403: Forbidden
+lille.fr	HTTPError: HTTP Error 404: Not Found
+zoostropkov.sk	TimeoutError: timed out
+zooliberec.cz	HTTPError: HTTP Error 401: Unauthorized
+baghdadzoo.org	RemoteDisconnected: Remote end closed connection without response
+visitsealife.com	HTTPError: HTTP Error 404: Not Found
+zoo.lyon.fr	HTTPError: HTTP Error 404: Not Found
+parc-merveilleux.lu	HTTPError: HTTP Error 404: Not Found
+twycrosszoo.org	HTTPError: HTTP Error 403: Forbidden
+miamiseaquarium.com	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+montagnedessinges.com	HTTPError: HTTP Error 403: Forbidden
+tierpark-alsdorf.de	HTTPError: HTTP Error 429: Too Many Requests
+arche-warder.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+tierpark-eilenburg.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+tierpark-goeppingen.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+sharkreef.com	TimeoutError: timed out
+zoo-vivarium.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+vogelpark-steinen.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+walterzoo.ch	TimeoutError: timed out
+tierpark-angermuende.de	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+tierparkneumuenster.de	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+exotarium-oberhof.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+tiergarten-moenchengladbach.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+zoogyor.com	RemoteDisconnected: Remote end closed connection without response
+tierpark.gera.de	URLError: <urlopen error [Errno 2] No such file or directory>
+sorocaba.sp.gov.br	URLError: <urlopen error [Errno 2] No such file or directory>
+tierpark.hirschfeld-sachsen.de	HTTPError: HTTP Error 404: Not Found
+stadt-falkenstein.de	HTTPError: HTTP Error 404: Not Found
+tiergarten.ulm.de	RemoteDisconnected: Remote end closed connection without response
+tierpark-weisswasser.de	HTTPError: HTTP Error 403: Forbidden
+tropenhaus-bansin.eu	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+seeteufel.ch	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+olmensezoo.be	HTTPError: HTTP Error 404: Not Found
+livingcoasts.org.uk	HTTPError: HTTP Error 403: Forbidden
+mnzoo.org	HTTPError: HTTP Error 403: Forbidden
+mnhn.fr	HTTPError: HTTP Error 403: Forbidden
+goteborg.se	HTTPError: HTTP Error 503: Service Unavailable
+zoodes3vallees.fr	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+wels.gv.at	HTTPError: HTTP Error 403: Forbidden
+tropicario.com	TimeoutError: timed out
+dekkeranthuriums.nl	HTTPError: HTTP Error 404: Not Found
+parczoologiquedeparis.fr	TimeoutError: The read operation timed out
+aoc.gov.tr	TimeoutError: timed out
+sajjangarhbiologicalpark.in	RemoteDisconnected: Remote end closed connection without response
+www2.bauru.sp.gov.br	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+freizeitpark-germendorf.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+zoodebrecen.hu	TimeoutError: timed out
+cityofpaloalto.org	HTTPError: HTTP Error 403: Forbidden
+vadaspark-budakeszi.hu	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+zohalim.com	RemoteDisconnected: Remote end closed connection without response
+reptilescenter.co.il	RemoteDisconnected: Remote end closed connection without response
+boker.org.il	HTTPError: HTTP Error 404: Not Found
+idahofallsidaho.gov	HTTPError: HTTP Error 403: Forbidden
+dimapur.nic.in	HTTPError: HTTP Error 404: Not Found
+dezonnegloed.be	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+zooparque.com.br	TimeoutError: timed out
+jawatimurpark2.com	HTTPError: HTTP Error 403: Forbidden
+ekazoo.ru	TimeoutError: timed out
+durrell.org	HTTPError: HTTP Error 404: Not Found
+pittsburghzoo.org	HTTPError: HTTP Error 403: Forbidden
+zoosad.by	TimeoutError: timed out
+surabayazoo.co.id	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+zoonovosib.ru	TimeoutError: timed out
+tjzoo.com.cn	HTTPError: HTTP Error 403: Forbidden
+zoo.perm.ru	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+zootimisoara.ro	RemoteDisconnected: Remote end closed connection without response
+zoo-seversk.ru	TimeoutError: timed out
+ci.alamogordo.nm.us	HTTPError: HTTP Error 404: Not Found
+awcp.gi	HTTPError: HTTP Error 403: Forbidden
+yaltazoo.org	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+kanpurzoo.org	HTTPError: HTTP Error 404: Not Found
+vellore.tn.nic.in	RemoteDisconnected: Remote end closed connection without response
+auduboninstitute.org	RemoteDisconnected: Remote end closed connection without response
+almaparkzoo.com.au	URLError: <urlopen error ('根据当前系统时钟或签名文件中的时间戳验证时要求的证书不在有效期内。',)>
+beardsleyzoo.com	HTTPError: HTTP Error 403: Forbidden
+bca.ac.uk	HTTPError: HTTP Error 403: Forbidden
+binderparkzoo.org	HTTPError: HTTP Error 307: Temporary Redirect
+alareen.bh	TimeoutError: The read operation timed out
+vancouver.ca	HTTPError: HTTP Error 403: Forbidden
+hampton.gov	HTTPError: HTTP Error 403: Forbidden
+sommerfugleparken.dk	RemoteDisconnected: Remote end closed connection without response
+aquariumdevalencia.com	RemoteDisconnected: Remote end closed connection without response
+cincinnatizoo.org	HTTPError: HTTP Error 403: Forbidden
+kza.org.kp	RemoteDisconnected: Remote end closed connection without response
+tierpark-goerlitz.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+avifauna.nl	HTTPError: HTTP Error 403: Forbidden
+birminghamzoo.com	HTTPError: HTTP Error 403: Forbidden
+moscowzoo.ru	TimeoutError: timed out
+tierpark-zittau.de	HTTPError: HTTP Error 404: Not Found
+hanoizoo.com	HTTPError: HTTP Error 410: Gone
+parks.org.il	HTTPError: HTTP Error 404: Not Found
+zoo.nsw.gov.au	RemoteDisconnected: Remote end closed connection without response
+zoonegaramalaysia.my	RemoteDisconnected: Remote end closed connection without response
+colombozoo.gov.lk	RemoteDisconnected: Remote end closed connection without response
+lpzoo.org	HTTPError: HTTP Error 403: Forbidden
+adelaidezoo.com.au	HTTPError: HTTP Error 403: Forbidden
+spbzoo.ru	TimeoutError: timed out
+kldzoo.ru	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+parcomega.ca	HTTPError: HTTP Error 403: Forbidden
+cza.nic.in	TimeoutError: timed out
+visit-tirana.com	TimeoutError: timed out
+longleat.co.uk	HTTPError: HTTP Error 403: Forbidden
+parc-animalier-pyrenees.com	TimeoutError: timed out
+parcdecleres.net	TimeoutError: timed out
+nzpnewdelhi.gov.in	URLError: <urlopen error ('证书的 CN 名与传递的值不匹配。',)>
+chapultepec.org.mx	HTTPError: HTTP Error 404: Not Found
+parcs-zoologiques-lumigny.fr	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+reserve-calviac.org	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+zoo-africansafari.com	HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.
+The last 30x error message was:
+Found
+bio-topia.fr	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+sbnature.org	HTTPError: HTTP Error 404: Not Found
+xcaret.com	HTTPError: HTTP Error 403: Forbidden
+zoo-ostrava.cz	HTTPError: HTTP Error 403: Forbidden
+kingdomofzion.co.nz	RemoteDisconnected: Remote end closed connection without response
+thrigbyhall.co.uk	HTTPError: HTTP Error 401: Unauthorized
+zoo-toulon.fr	HTTPError: HTTP Error 403: Forbidden
+alligatorfarm.com	TimeoutError: timed out
+pnhzp.gov.in	TimeoutError: timed out
+bresciamusei.com	HTTPError: HTTP Error 403: Forbidden
+butterfly-world-iow.co.uk	HTTPError: HTTP Error 403: Forbidden
+cwpzoo.com	RemoteDisconnected: Remote end closed connection without response
+childrensaquariumfairpark.com	RemoteDisconnected: Remote end closed connection without response
+collinsmszoo.com	RemoteDisconnected: Remote end closed connection without response
+curraghswildlifepark.im	HTTPError: HTTP Error 403: Forbidden
+dartmoorzoo.org.uk	HTTPError: HTTP Error 403: Forbidden
+zoo.emporia-kansas.gov	RemoteDisconnected: Remote end closed connection without response
+thedeyoungfamilyzoo.com	HTTPError: HTTP Error 403: Forbidden
+dhodialpheasantry.com	RemoteDisconnected: Remote end closed connection without response
+www2.pr.gov	RemoteDisconnected: Remote end closed connection without response
+chhatbirzoo.gov.in	TimeoutError: timed out
+elmwoodparkzoo.org	HTTPError: HTTP Error 403: Forbidden
+endangeredwolfcenter.org	HTTPError: HTTP Error 403: Forbidden
+parquemet.cl	TimeoutError: timed out
+flyinghighbirdsanctuary.com	RemoteDisconnected: Remote end closed connection without response
+folsom.ca.us	HTTPError: HTTP Error 403: Forbidden
+fossilrim.com	RemoteDisconnected: Remote end closed connection without response
+curiodyssey.org	TimeoutError: timed out
+glasgowzoo.co.uk	HTTPError: HTTP Error 403: Forbidden
+gvzoo.com	HTTPError: HTTP Error 403: Forbidden
+greenvillezoo.com	HTTPError: HTTP Error 403: Forbidden
+gulfbreezezoo.org	RemoteDisconnected: Remote end closed connection without response
+hhpz.org	HTTPError: HTTP Error 403: Forbidden
+hutchgov.com	RemoteDisconnected: Remote end closed connection without response
+idahoaquarium.net	RemoteDisconnected: Remote end closed connection without response
+jacksonzoo.org	RemoteDisconnected: Remote end closed connection without response
+gpzoo.org	TimeoutError: timed out
+loscoyotes.df.gob.mx	RemoteDisconnected: Remote end closed connection without response
+fundazoo.org	HTTPError: HTTP Error 404: Not Found
+zoo.quilpue.cl	HTTPError: HTTP Error 404: Not Found
+en.shwzoo.com	TimeoutError: timed out
+kdu.com	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+www5.city.kyoto.jp	HTTPError: HTTP Error 404: Not Found
+zoo-koki.com	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+junglecatworld.com	TimeoutError: timed out
+lucknowzoo.in	RemoteDisconnected: Remote end closed connection without response
+mgzoo.com	HTTPError: HTTP Error 404: Not Found
+cityblm.org	HTTPError: HTTP Error 403: Forbidden
+durban.gov.za	HTTPError: HTTP Error 404: Not Found
+monartozoo.com.au	HTTPError: HTTP Error 403: Forbidden
+montgomeryzoo.com	HTTPError: HTTP Error 403: Forbidden
+bigbearzoo.org	HTTPError: HTTP Error 403: Forbidden
+wildgehege-herborn.de	HTTPError: HTTP Error 503: Service Unavailable
+wasserstern.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+gallowaywildlife.org.uk	HTTPError: HTTP Error 500: Internal Server Error
+zooderminis.de	HTTPError: HTTP Error 404: Not Found
+tierpark-wittenberg.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+rockhamptonzoo.com.au	HTTPError: HTTP Error 403: Forbidden
+sheprethwildlifepark.co.uk	HTTPError: HTTP Error 403: Forbidden
+woodsidewildlife.com	URLError: <urlopen error [Errno 2] No such file or directory>
+amazonazoo.co.uk	HTTPError: HTTP Error 403: Forbidden
+parcofaunistico.tn.it	TimeoutError: timed out
+cityoflondon.gov.uk	HTTPError: HTTP Error 404: Not Found
+cavershamwildlife.com.au	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+wildparkmueden.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+fallkulla.munstadi.fi	RemoteDisconnected: Remote end closed connection without response
+discoveramazonia.co.uk	TimeoutError: timed out
+conservatorscenter.org	URLError: <urlopen error [Errno 2] No such file or directory>
+monkeypark.com	HTTPError: HTTP Error 403: Forbidden
+cszoo.com.cn	TimeoutError: timed out
+la-foret-des-singes.com	HTTPError: HTTP Error 403: Forbidden
+zoodefalardeau.com	HTTPError: HTTP Error 525: <none>
+munkholmzoo.dk	HTTPError: HTTP Error 454: 
+zooguadalajara.es	URLError: <urlopen error ('证书的 CN 名与传递的值不匹配。',)>
+kanozoo.nazap.org.ng	URLError: <urlopen error [Errno 2] No such file or directory>
+zooboise.org	HTTPError: HTTP Error 403: Forbidden
+zoo.amarillo.gov	HTTPError: HTTP Error 404: Not Found
+natureandraptor.org	HTTPError: HTTP Error 403: Forbidden
+newforestwildlifepark.co.uk	HTTPError: HTTP Error 403: Forbidden
+nwtrek.org	HTTPError: HTTP Error 403: Forbidden
+nowrawildlifepark.com.au	RemoteDisconnected: Remote end closed connection without response
+guarulhos.sp.gov.br	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+pwpark.com	HTTPError: HTTP Error 403: Forbidden
+peoriazoo.org	HTTPError: HTTP Error 403: Forbidden
+swansea.gov.uk	HTTPError: HTTP Error 403: Forbidden
+minec.gob.ve	RemoteDisconnected: Remote end closed connection without response
+aurora-il.org	HTTPError: HTTP Error 403: Forbidden
+reepark.dk	HTTPError: HTTP Error 454: <none>
+tucsonzoo.org	HTTPError: HTTP Error 404: Not Found
+riversidediscoverycenter.org	HTTPError: HTTP Error 403: Forbidden
+forest.bih.nic.in	RemoteDisconnected: Remote end closed connection without response
+santaanazoo.org	HTTPError: HTTP Error 403: Forbidden
+sarasotajunglegardens.com	HTTPError: HTTP Error 403: Forbidden
+scz.org	HTTPError: HTTP Error 409: Conflict
+serpentsafari.net	HTTPError: HTTP Error 403: Forbidden
+decatur-parks.org	HTTPError: HTTP Error 404: Not Found
+shambalaanimalkingdom.com.au	RemoteDisconnected: Remote end closed connection without response
+wildlifepark.gov.ns.ca	RemoteDisconnected: Remote end closed connection without response
+karachizoo.pk	RemoteDisconnected: Remote end closed connection without response
+newzoo.org	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+stappscirclesranch.com	RemoteDisconnected: Remote end closed connection without response
+tnaqua.org	HTTPError: HTTP Error 403: Forbidden
+nainitalzoo.org.in	TimeoutError: timed out
+tristatezoologicalpark.com	RemoteDisconnected: Remote end closed connection without response
+pbzt.recherches.gov.mg	RemoteDisconnected: Remote end closed connection without response
+maroparque.es	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+parcoittico.it	HTTPError: HTTP Error 406: Not Acceptable
+zoo13.ru	HTTPError: HTTP Error 404: Not Found
+stadt-thum.de	HTTPError: HTTP Error 404: Not Found
+zoo.com.sa	RemoteDisconnected: Remote end closed connection without response
+junglesafari.cg.nic.in	URLError: <urlopen error [Errno 2] No such file or directory>
+ecoparkamer.com	URLError: <urlopen error [Errno 2] No such file or directory>
+lintonzoo.com	HTTPError: HTTP Error 403: Forbidden
+tierpark-geithain.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+hpforest.gov.in	RemoteDisconnected: Remote end closed connection without response
+imozoo.im.gov.ng	URLError: <urlopen error [Errno 2] No such file or directory>
+zoo-de-mescoules.com	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+parks.or.jp	URLError: <urlopen error [Errno 2] No such file or directory>
+ponderosa-zoo.co.uk	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+oskolzoo.ru	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+bodetal.de	HTTPError: HTTP Error 404: Not Found
+tiergarten-grossgerau.de	HTTPError: HTTP Error 403: Forbidden
+sfz-ilmenau.de	HTTPError: HTTP Error 404: Not Found
+accgov.com	URLError: <urlopen error [Errno 2] No such file or directory>
+thegreenplanetdubai.com	HTTPError: HTTP Error 403: Forbidden
+monkeyplanet.moscow	URLError: <urlopen error [Errno 2] No such file or directory>
+discoverbundaberg.com.au	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+ukumari.org	HTTPError: HTTP Error 403: Forbidden
+foerderverein-tiergarten-sonneberg.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+vallartazoo.com	HTTPError: HTTP Error 404: Not Found
+zoosibiu.ro	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+umgeniriverbirdpark.co.za	URLError: <urlopen error ('根据当前系统时钟或签名文件中的时间戳验证时要求的证书不在有效期内。',)>
+uwwguam.com	URLError: <urlopen error ('根据当前系统时钟或签名文件中的时间戳验证时要求的证书不在有效期内。',)>
+wildwnc.org	HTTPError: HTTP Error 403: Forbidden
+malinkipark.ru	URLError: <urlopen error ('证书的 CN 名与传递的值不匹配。',)>
+turtlebackzoo.org	TimeoutError: timed out
+zoo.org	HTTPError: HTTP Error 403: Forbidden
+worldofbirds.org.za	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+zoomontana.org	HTTPError: HTTP Error 403: Forbidden
+avifauna.net	HTTPError: HTTP Error 403: Forbidden
+sazoo.org	HTTPError: HTTP Error 403: Forbidden
+pbh.gov.br	HTTPError: HTTP Error 403: Forbidden
+mupa.gob.pa	HTTPError: HTTP Error 403: Forbidden
+data.sedema.cdmx.gob.mx	HTTPError: HTTP Error 500: Internal Server Error
+zoo.kcg.gov.tw	RemoteDisconnected: Remote end closed connection without response
+mangaldasgarcas.com.br	HTTPError: HTTP Error 403: Forbidden
+zoo.fzb.rs.gov.br	RemoteDisconnected: Remote end closed connection without response
+frosozoo.se	HTTPError: HTTP Error 404: Not Found
+lyckseledjurpark.com	RemoteDisconnected: Remote end closed connection without response
+zoo-vyskov.cz	HTTPError: HTTP Error 455: Client Error
+gzzoo.com	HTTPError: HTTP Error 403: Forbidden
+zoo.e-tobe.com	RemoteDisconnected: Remote end closed connection without response
+zoomarine.pt	TimeoutError: timed out
+ishikawazoo.jp	URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1002)>
+city.tokushima.tokushima.jp	HTTPError: HTTP Error 404: Not Found
+erlebnistierpark.de	URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1002)>
+ucs.br	HTTPError: HTTP Error 404: NOT FOUND
+prehistoric-inc.square.site	URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1002)>
+tierfreunde-schwanenteich.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+letzenberg-tierpark-malsch.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+zoologicoelpantanal.com	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+axevalleypark.co.uk	URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1002)>
+millerzoo.ca	HTTPError: HTTP Error 403: Forbidden
+tiererlebnisparkbell.de	HTTPError: HTTP Error 403: Forbidden
+seibu-group.co.jp	RemoteDisconnected: Remote end closed connection without response
+tierpark-walldorf.de	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+jambuzoo.org	HTTPError: HTTP Error 404: Not Found
+vmc.gov.in	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+tierpark-greifswald.de	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+city.komoro.lg.jp	HTTPError: HTTP Error 404: Not Found
+sandanike-kouen.or.jp	HTTPError: HTTP Error 404: Not Found
+city.okazaki.aichi.jp	HTTPError: HTTP Error 503: Service Unavailable
+lampazoo.cl	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+zoo.mendoza.gov.ar	RemoteDisconnected: Remote end closed connection without response
+zootabor.eu	HTTPError: HTTP Error 455: Client Error
+zoologico.org.ni	RemoteDisconnected: Remote end closed connection without response
+adventureaquarium.com	HTTPError: HTTP Error 403: Forbidden
+taronga.org.au	HTTPError: HTTP Error 404: Not Found
+city.kiryu.lg.jp	TimeoutError: timed out
+municipiosp.com.ar	RemoteDisconnected: Remote end closed connection without response
+cityoflufkin.com	HTTPError: HTTP Error 403: Forbidden
+heavenscorner.net	RemoteDisconnected: Remote end closed connection without response
+blaavandzoo.dk	TimeoutError: timed out
+seaworld.com.au	HTTPError: HTTP Error 403: Forbidden
+zoosauvage.org	HTTPError: HTTP Error 403: Forbidden
+marcellenatureza.com	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+farukyalcinzoo.com	TimeoutError: timed out
+vogelpark-irgenoed.de	HTTPError: HTTP Error 404: Not Found
+lavalleedestortues.fr	HTTPError: HTTP Error 404: Not Found
+zoo.tau.ac.il	RemoteDisconnected: Remote end closed connection without response
+bbkkarpinfauna.eus	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+tierpark-zabakuck.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+leozoo.org	HTTPError: HTTP Error 403: Forbidden
+zooveldhoven.nl	HTTPError: HTTP Error 500: Internal Server Error
+bdlsw.com.cn	TimeoutError: timed out
+charleville-mezieres.fr	HTTPError: HTTP Error 404: Not Found
+darwineum-zoo-rostock.de	RemoteDisconnected: Remote end closed connection without response
+stockholm.se	HTTPError: HTTP Error 404: Not Found
+zoo.ba.gov.br	TimeoutError: timed out
+zoomorelia.michoacan.gob.mx	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+longislandaquarium.com	HTTPError: HTTP Error 403: Forbidden
+acuarionacional.cu	RemoteDisconnected: Remote end closed connection without response
+niof-eg.com	HTTPError: HTTP Error 403: Forbidden
+aquarium-museum.uliege.be	HTTPError: HTTP Error 500: Internal Server Error
+vanaqua.org	HTTPError: HTTP Error 403: Forbidden
+cretaquarium.gr	TimeoutError: timed out
+nmmba.gov.tw	RemoteDisconnected: Remote end closed connection without response
+atlanterhavsparken.no	HTTPError: HTTP Error 404: Not Found
+rhodes-aquarium.hcmr.gr	TimeoutError: timed out
+multimar-wattforum.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+sheddaquarium.org	HTTPError: HTTP Error 403: Forbidden
+fisheries.go.th	TimeoutError: timed out
+natuurmuseumterschelling.nl	RemoteDisconnected: Remote end closed connection without response
+natuurcentrumameland.nl	HTTPError: HTTP Error 500: Internal Server Error
+fws.gov	HTTPError: HTTP Error 403: Forbidden
+worldaquarium.net	RemoteDisconnected: Remote end closed connection without response
+aquariumdelareunion.com	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+kepco.co.jp	HTTPError: HTTP Error 403: Forbidden
+ryuhyo.com	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+jyllandsakvariet.dk	HTTPError: HTTP Error 454: 
+silvertoncasino.com	HTTPError: HTTP Error 404: Not Found
+jakarta-aquarium.com	HTTPError: HTTP Error 500: Internal Server Error
+getxoaquarium.com	HTTPError: HTTP Error 404: Not Found
+scalare-fulda.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+gacoast.uga.edu	HTTPError: HTTP Error 511: Network Authentication Required
+isfahanaquarium.ir	URLError: <urlopen error [Errno 2] No such file or directory>
+macduff-aquarium.org.uk	HTTPError: HTTP Error 403: Forbidden
+aquarium-des-tropiques.com	HTTPError: HTTP Error 403: Forbidden
+bioparquepantanal.ms.gov.br	HTTPError: HTTP Error 403: Forbidden
+tnap.jp	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+tcaqua.com.tw	HTTPError: HTTP Error 403: Forbidden
+newportaquarium.com	HTTPError: HTTP Error 403: Forbidden
+oceandiscovery.ca	HTTPError: HTTP Error 503: Service Unavailable
+zh.chimelong.com	RemoteDisconnected: Remote end closed connection without response
+oceanworld.com.tw	HTTPError: HTTP Error 403: Forbidden
+aquariumofniagara.org	HTTPError: HTTP Error 403: Forbidden
+malmo.se	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+meereszentrum.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+qdunderwaterworld.com	TimeoutError: timed out
+dane-kerry.com	HTTPError: HTTP Error 403: Forbidden
+odyseaaquarium.com	HTTPError: HTTP Error 503: Service Unavailable
+aquarium.nefsc.noaa.gov	RemoteDisconnected: Remote end closed connection without response
+ocearium-croisic.fr	TimeoutError: timed out
+primocean.ru	TimeoutError: timed out
+aquarium.com.ar	TimeoutError: timed out
+shhcoceanpark.com	TimeoutError: timed out
+acuariodelrioparana.gob.ar	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+aquarium-du-roc.com	HTTPError: HTTP Error 403: Forbidden
+aquariodeubatuba.com.br	HTTPError: HTTP Error 403: Forbidden
+moskvarium.ru	TimeoutError: timed out
+grandviewaquarium.com	TimeoutError: timed out
+aquarium-tregastel.com	RemoteDisconnected: Remote end closed connection without response
+sepaq.com	HTTPError: HTTP Error 403: Forbidden
+oceano.org	HTTPError: HTTP Error 404: Not Found
+cineaqua.com	HTTPError: HTTP Error 404: Not Found
+mareis.fr	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+museumaquariumdenancy.eu	HTTPError: HTTP Error 500: Internal Server Error
+nausicaa.co.uk	HTTPError: HTTP Error 403: Forbidden
+nausicaa.fr	HTTPError: HTTP Error 403: Forbidden
+oceanopolis.com	HTTPError: HTTP Error 403: Forbidden
+coruna.gal	HTTPError: HTTP Error 403: Forbidden
+aquariumvarna.com	HTTPError: HTTP Error 444: 
+aquariumperigordnoir.com	TimeoutError: timed out
+thedubaiaquarium.com	HTTPError: HTTP Error 403: Forbidden
+silvertownquays-london.com	RemoteDisconnected: Remote end closed connection without response
+mundomar.es	RemoteDisconnected: Remote end closed connection without response
+siamoceanworld.co.th	RemoteDisconnected: Remote end closed connection without response
+alushta-aqua.ru	TimeoutError: timed out
+mundomarino.com.ar	HTTPError: HTTP Error 403: Forbidden
+63.co.kr	TimeoutError: timed out
+naturwildpark-freisen.de	RemoteDisconnected: Remote end closed connection without response
+greifvogelstation-hellenthal.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+wildpark-silz.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+schweinfurt.de	HTTPError: HTTP Error 404: Not Found
+grizzlydiscoveryctr.org	HTTPError: HTTP Error 418: I'm a teapot
+wildpark-duesseldorf.de	TimeoutError: timed out
+bruderhaus.ch	TimeoutError: timed out
+bilsteintal.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+wildpark.ludwigshafen.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+saarwellingen.de	HTTPError: HTTP Error 404: Not Found
+parcanimalierdebouillon.be	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+wichern-diakonie.de	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+kiel.de	HTTPError: HTTP Error 404: Nichts gefunden
+wildpark-hardegsen.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+wildpark-osterzgebirge.de	HTTPError: HTTP Error 503: Service Temporarily Unavailable
+erlebniswelt-assling.at	HTTPError: HTTP Error 403: Forbidden
+sixflags.com	HTTPError: HTTP Error 404: Not Found
+leofoo.com.tw	HTTPError: HTTP Error 404: Not Found
+village.com.au	HTTPError: HTTP Error 502: Bad Gateway
+int.chimelong.com	RemoteDisconnected: Remote end closed connection without response
+wildgatter-essen.de	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>
+qhdzoo.com	RemoteDisconnected: Remote end closed connection without response
+nasusafari.com	HTTPError: HTTP Error 403: Forbidden
+wagontrails.com	HTTPError: HTTP Error 403: Forbidden
+zoofari.com.mx	URLError: <urlopen error [Errno 2] No such file or directory>
+safaripark-kan.com	TimeoutError: timed out
+safari-zoo.com	URLError: <urlopen error _ssl.c:985: The handshake operation timed out>

@@ -1,0 +1,106 @@
+Preise + Tickets – cc
+
+Menü
+
+Deutsch | Polnisch | Englisch
+
+${item.name}
+
+${item.name}
+
+${item.name}
+
+Ein tierisches Vergnügen!
+
+de > ZooBesuch > Preise + Tickets
+Preise + Tickets
+
+ACHTUNG: Neue Preise!
+Ticketverkauf nur an der Kasse. Zahlung mit der EC-Karte möglich . Es werden alle Kreditkarten, außer American Express, akzeptiert.
+
+TAGESKARTEN Preis pro Person
+
+Familienticket
+(2 Erwachsene mit bis zu 4 Kindern) EUR 35,00
+
+Erwachsene/r EUR 14,00
+
+Ermäßigt* EUR 7,00
+
+Kind/Schüler (4–17 Jahre) EUR 7,00
+
+Kind (0–3 Jahre) kostenfrei
+
+Begleitperson für Schwerbehinderte lt. Ausweis (B) kostenfrei
+
+Geburtstagskinder jeden Alters** kostenfrei
+
+Besuch der Zooschule zzgl. zum Eintritt EUR 2,50
+
+JAHRESKARTEN (1 Jahr lang gültig) Preis pro Person
+
+Familienjahresticket
+(2 Erwachsene mit bis zu 4 Kindern)*** EUR 98,00
+
+Erwachsene/r EUR 49,00
+
+Ermäßigt* EUR 25,00
+
+Kind/Schüler (4–17 Jahre) EUR 25,00
+
+Kind (0–3 Jahre) kostenfrei
+
+KOMBITICKET EBERSWALDE **** Preis pro Person
+
+Erwachsene/r EUR 18,00
+
+Ermäßigt* EUR 9,00
+
+Kind/Schüler (4–17 Jahre) EUR 9,00
+
+Kind (0–3 Jahre) kostenfrei
+
+GRUPPENTICKET Preis pro Person
+
+ab 10 Personen: Erwachsene/r EUR 12,00
+
+ab 10 Personen: Kind/Schüler (4–17 Jahre)
+(inkl. 1 kostenfreie Begleitperson je 10 zahlende Kinder) EUR 6,00
+
+ab 100 Personen: Erwachsene/r EUR 11,00
+
+ab 100 Personen: Kind/Schüler (4–17 Jahre)
+(inkl. 1 kostenfreie Begleitperson je 10 zahlende Kinder) EUR 5,00
+
+Nur mit Voranmeldung: zooschule@eberswalde.de Preis pro Gruppe zzgl. Eintritt
+
+Führungen
+ab 10 bis bis max. 25 Personen zzgl. zum Eintritt pro angefangene Stunde EUR 60,00
+
+Kindergeburtstag (nur Mo–Fr)
+bis zu 8 Kinder. Für jedes weitere Kind bezahlen Sie den regulären Zooeintritt zuzüglich 2,50 Euro Zooschulgebühr; das Geburtstagskind hat freien Eintritt (ca. 2,5 Std.) EUR 70,00
+
+Trauungen
+inkl. Tierparade (30 Min.), rustikal dekorierter Raum EUR 130,00
+
+* Inhaber/-innen Schwerbehindertenausweis oder Betreuungspass, Auszubildende, Studierende, Freiwilligendienstleistende, Eberswalde-Pass, Arbeitslosengeld- oder Grundsicherungsempfangende
+
+** Geburtstagskinder jeden Alters erhalten an ihrem Geburtstag freien Eintritt gegen Vorlage eines Nachweises (Ausweis oder Geburtsurkunde) an der Kasse.
+
+*** Die Erwachsenen sind namentlich zu benennen.
+
+**** Das Kombiticket berechtigt zum einmaligen Besuch von Zoo, Museum und Familiengarten. Alle drei Einrichtungen haben unterschiedliche Standorte in der Stadt Eberswalde.
+
+VERMIETUNG Preis pro Tag
+
+Bollerwagen
+(zzgl. EUR 20,00 Kaution oder Pfand) EUR 5,00
+
+Motorrad- und Fahrradboxen (abschließbar)
+(zzgl. EUR 20,00 Kaution oder Pfand) kostenfrei
+
+Zurück zur Startseite
+
+${item.name}
+
+Diese Website benutzt Cookies. Wenn du die Website weiter nutzt, gehen wir von deinem Einverständnis aus. OK Nein Datenschutzerklärung

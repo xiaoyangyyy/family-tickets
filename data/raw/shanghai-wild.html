@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no" />
+		<meta name="apple-mobile-web-app-capable" content="yes" />
+		<meta name="apple-mobile-web-app-status-bar-style" content="black" />
+		<meta name="format-detection" content="telephone=no" />
+		<meta name="keywords" content="" />
+		<meta name="description" content="" />
+		<meta name="author" content="上海野生动物园 www.shwzoo.com" />
+		<meta name="renderer" content="webkit" />
+		<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+		<meta name="referrer" content="no-referrer" />		
+		<title></title>
+		<link rel="icon" type="images/x-icon" href="/favicon.ico" />
+		<link rel="stylesheet" type="text/css" href="plug-in/0kinglink/css/swiper.min.css"/>
+		<link rel="stylesheet" type="text/css" href="plug-in/0kinglink/css/bootstrap.min.css" />
+		<link rel="stylesheet" type="text/css" href="plug-in/0kinglink/css/style.css?v=1" />
+
+		<script src="plug-in/0kinglink/js/jquery.min.js" type="text/javascript" charset="utf-8"></script>
+		<script src="plug-in/0kinglink/js/swiper.min.js" type="text/javascript" charset="utf-8"></script>
+		<script src="plug-in/0kinglink/js/bootstrap.min.js" type="text/javascript" charset="utf-8"></script>
+		<!--[if IE]>
+			<script src="plug-in/0kinglink/js/html5shiv.js" type="text/javascript" charset="utf-8"></script>
+			<script src="plug-in/0kinglink/js/respond.min.js" type="text/javascript" charset="utf-8"></script>
+		<![endif]-->
+		</head>
+	<body class="bgf7">
+		<!-- header -->
+		<section class="header"><div class="fixed-top">
+	<div class="header-top">
+		<div class="container">
+			<div class="announcement">
+				<span>公告</span>
+				<a href="javascript:void(0);" data-bs-toggle="modal" data-bs-target="#announcementModal"></a>
+			</div>
+			<div class="weather weather-pc">				
+				<iframe allowtransparency="true" frameborder="0" width="215" height="24" scrolling="no" src="//tianqi.2345.com/plugin/widget/index.htm?s=3&z=1&t=1&v=0&d=1&bd=0&k=&f=&ltf=009944&htf=cc0000&q=1&e=0&a=0&c=58362&w=215&h=24&align=center"></iframe>
+			</div>
+			<div class="weather weather-min">				
+				<iframe allowtransparency="true" frameborder="0" width="56" height="30" scrolling="no" src="//tianqi.2345.com/plugin/widget/index.htm?s=3&z=3&t=1&v=0&d=1&bd=0&k=&f=&ltf=009944&htf=cc0000&q=1&e=0&a=0&c=58362&w=56&h=30&align=center"></iframe>
+			</div>
+			<div class="language">
+				<a href="/">中文</a>
+				<a href="indexEn.do">English</a>
+				<!-- <a href="/"><img src="plug-in/0kinglink/images/cn.jpg" alt="中文"></a>
+				<a href="indexEn.do"><img src="plug-in/0kinglink/images/en.jpg" alt="英文"></a> -->
+			</div>
+		</div>
+	</div>
+	<nav class="navbar navbar-expand-lg">
+		<div class="container">
+			<a href="/" class="navbar-brand">
+				<img class="navbar-brand-item" src="plug-in/0kinglink/images/newLogo.png" alt="logo">
+			</a>
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+				<!-- <span class="sr-only">切换导航</span> -->
+				<span class="icon-bar"></span>
+				<span class="icon-bar"></span>
+				<span class="icon-bar"></span>
+			</button>
+			<div class="collapse navbar-collapse" id="collapsibleNavbar">
+				<div class="navbar-tel-btn">
+					<div class="navbar-tel"><a href="tel:021-58036000"><img src="plug-in/0kinglink/images/icon/tel.svg" alt="tel"></a></div>
+					<div class="navbar-btn"><a href="https://shwzoo.techown.com/gwgp/" target="_blank">立即订票</a></div>
+				</div>
+				<ul class="navbar-nav navbar-nav-scroll ms-auto">
+					<li class="nav-item"><a class="nav-link" href="/">网站首页</a></li>
+					<li class="nav-item"><a class="nav-link" href="https://shwzoo.techown.com/gwgp/" target="_blank">门票与年卡</a></li>
+					<li class="nav-item"><a class="nav-link" href="index.do?product&typeId=5">乐游上野 </a></li>
+					<li class="nav-item"><a class="nav-link" href="index.do?cases&typeId=1">科普教育</a></li>
+					<li class="nav-item"><a class="nav-link" href="index.do?guide">游园指南</a></li>
+					<li class="nav-item"><a class="nav-link" href="index.do?video">精彩视频 </a></li>
+					<li class="nav-item"><a class="nav-link" href="index.do?about">关于我们 </a></li>
+				</ul>
+			</div>
+			<div class="navbar-tel-btn">
+				<div class="navbar-tel"><a href="tel:021-58036000"><img src="plug-in/0kinglink/images/icon/tel.svg" alt="tel"></a></div>
+				<div class="navbar-btn"><a href="https://shwzoo.techown.com/gwgp/" target="_blank">立即订票</a></div>
+			</div>
+		</div>
+	</nav>
+</div>
+<!-- announcement模态框 -->
+<div class="modal fade" id="announcementModal">
+	<div class="announcement-modal">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<!-- 模态框头部 -->
+				<div class="modal-header">
+					<img src="plug-in/0kinglink/images/icon/element-3.png" alt="公告">
+					<h4 class="modal-title">公告</h4>
+					<button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+				</div>
+				<!-- 模态框内容 -->
+				<div class="modal-body">
+					<div class="InfoContent">
+						</div>
+				</div>
+				<div class="modal-footer">					
+					<button type="button" class="btn" data-bs-dismiss="modal">我知道了</button>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<!-- 侧边栏 -->
+<div class="sidebarRight open">
+	<!-- <div class="sidebarClose">×</div>
+	<div class="sidebarOpen"><span><img src="plug-in/0kinglink/images/icon/arrow.png"></span></div> -->
+	<div class="sidebar">
+		<a href="https://shwzoo.techown.com/gwgp/" target="_blank">
+			<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30"><path class="cls-2" d="M15,30A15,15,0,1,1,30,15,15,15,0,0,1,15,30Zm0-2.14A12.86,12.86,0,1,0,2.14,15,12.86,12.86,0,0,0,15,27.86ZM13.93,17.27V15.13H9.64a1.07,1.07,0,0,1,0-2.14h3.63L9.61,9.33a1.07,1.07,0,0,1,1.51-1.52l4.06,4.06,4.05-4.06a1.09,1.09,0,0,1,1-.29,1.07,1.07,0,0,1,.48,1.81L17.09,13h3.27a1.07,1.07,0,0,1,0,2.14H16.07v2.14h4.29a1.08,1.08,0,0,1,0,2.15H16.07v3.21a1.07,1.07,0,0,1-2.14,0V19.42H9.64a1.08,1.08,0,0,1,0-2.15Zm0,0"/></svg>
+			<span>票价</span>
+		</a>
+	<!--	<a href="index.do?traffic">
+			<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30"><path class="cls-2" d="M0,13.51a1.13,1.13,0,1,1,2.25,0V24.64a.38.38,0,0,0,.38.38A.34.34,0,0,0,2.8,25L8.25,22a2.6,2.6,0,0,1,2.56,0l8.88,5.24a.36.36,0,0,0,.35,0l7.5-3.77a.39.39,0,0,0,.21-.34V13.51a1.13,1.13,0,1,1,2.25,0V23.2a2.65,2.65,0,0,1-1.46,2.38L21,29.35a2.62,2.62,0,0,1-2.49-.09L9.68,24a.4.4,0,0,0-.37,0L3.87,27a2.6,2.6,0,0,1-1.25.31A2.64,2.64,0,0,1,0,24.64V13.51ZM23.63,8.86c0,3.09-2.58,6.79-7.64,11.26a1.47,1.47,0,0,1-2,0C9,15.65,6.38,12,6.38,8.86a8.63,8.63,0,0,1,17.25,0Zm-15,0C8.63,11,10.72,14.12,15,18c4.28-3.87,6.38-7,6.38-9.13A6.3,6.3,0,0,0,15,2.63,6.29,6.29,0,0,0,8.63,8.86ZM15,11.25A2.25,2.25,0,1,1,17.25,9,2.25,2.25,0,0,1,15,11.25Zm0,0"/></svg>
+			<span>地图</span>
+		</a>  -->
+		<a class="time-activity" href="javascript:void(0);">
+			<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30"><path class="cls-2" d="M15,2.14a12.73,12.73,0,0,1,5,1A12.94,12.94,0,0,1,26.85,10a12.88,12.88,0,0,1,0,10A12.94,12.94,0,0,1,20,26.85a12.88,12.88,0,0,1-10,0A12.94,12.94,0,0,1,3.15,20a12.88,12.88,0,0,1,0-10A12.94,12.94,0,0,1,10,3.15a12.73,12.73,0,0,1,5-1M15,0A15,15,0,1,0,30,15,15,15,0,0,0,15,0Zm0,0"/><path class="cls-2" d="M21.41,16.07H15A1.07,1.07,0,0,1,13.93,15V5.4a1.07,1.07,0,1,1,2.14,0v8.53h5.34a1.07,1.07,0,0,1,0,2.14Zm0,0"/></svg>
+			<span>时间</span>
+			<div class="function-infor">
+				<div class="info">
+                                        <p>开放时间具体以现场公告为准</p>
+						<p><span>常规(2-6月，9月平日，国庆节后-11月30日)</span></p>
+                                        <p>9:00-17:00</p>
+					<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+
+
+					<p><span>夜公园：7-8月，9月双休日，节假日，国庆期间</span></p>
+                                        <p>9:00-21:00</p>
+					<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+					<p><span>12月-1月</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+                                        <p>9:00-16:30</p>
+					<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>	
+
+
+				</div>
+			</div>
+		</a>
+		<a href="tel:021-58036000">
+			<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30"><path class="cls-2" d="M28,13.24C27.85,6.09,22.31.31,15.5.31h-1C7.69.31,2.15,6.09,2,13.24a4,4,0,0,0-2,3.45v2a4,4,0,0,0,8,0v-2a4,4,0,0,0-4-4C4.43,6.9,9,2.31,14.5,2.31h1C21,2.31,25.57,6.9,26,12.69a4,4,0,0,0-4,4v2a4,4,0,0,0,2.86,3.81,10.55,10.55,0,0,1-6,3.89,2.5,2.5,0,1,0-.24,2.11,12.59,12.59,0,0,0,8.7-6.05A4,4,0,0,0,30,18.69v-2a4,4,0,0,0-2-3.45ZM6,16.69v2a2,2,0,0,1-4,0v-2a2,2,0,0,1,4,0Zm22,2a2,2,0,0,1-1.91,2l-.08,0s0,0,0,.05a2,2,0,0,1-2-2v-2a2,2,0,1,1,4,0Zm0,0"/></svg>
+			<span>客服</span>
+			<div class="function-infor">
+				<div class="info">
+					<p>电话：021-58036000</p>
+				</div>
+			</div>
+		</a>
+		<a class="gotop" href="javascript:void(0);">
+			<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30"><path class="cls-2" d="M27.32,0H2.68a1.51,1.51,0,0,0,0,3H27.32a1.51,1.51,0,0,0,0-3ZM16.07,5a1.5,1.5,0,0,0-2.13,0L3.56,15.39a1.51,1.51,0,0,0,2.13,2.13l7.8-7.8V28.49a1.51,1.51,0,0,0,3,0V9.72l7.8,7.8a1.51,1.51,0,0,0,1.06.44,1.53,1.53,0,0,0,1.07-.44,1.5,1.5,0,0,0,0-2.13Zm0,0"/></svg>
+			<span>顶部</span>
+		</a>
+	</div>
+</div>
+
+<script type="text/javascript">
+	$(function(){
+		$('.navbar-toggler').click(function(){
+			$(this).toggleClass('navbar-close');
+			$('body').toggleClass('filter');
+		});
+		
+		// 返回顶部
+		$(window).scroll(function() {
+			if($(window).scrollTop()>0){
+				$('.header').addClass('headerEffect');
+			}else{
+				$('.header').removeClass('headerEffect');
+			}
+		});
+		
+		$("body").on('click', '.gotop', function () {
+			$('body,html').animate({
+				scrollTop: 0
+			}, 500);
+			return false;
+		});
+		
+		// 侧边栏
+		$('.sidebarClose').click(function(){
+			$('.sidebarRight').toggleClass('open');
+		});
+		$('.sidebarOpen').click(function(){
+			$('.sidebarRight').toggleClass('open');
+		});
+		// 判断屏幕是否滚动
+		let t1 = 0;
+		let t2 = 0;
+		let timer = null; // 定时器
+		
+		// scroll监听
+		document.onscroll = function() {
+			clearTimeout(timer);
+			t1 = getScrollTop();
+			timer = setTimeout(isScrollEnd, 500);
+			$(".float_poster,.sidebarRight").addClass("on");
+		}
+		
+		function isScrollEnd() {
+			t2 = getScrollTop();
+			if(t2 === t1) {
+				$(".float_poster,.sidebarRight").removeClass("on");
+			}
+		}
+		
+		function getScrollTop() {
+			return document.documentElement.scrollTop || document.body.scrollTop;
+		};
+		
+		// 第一次进入网站显示公告
+		$(document).ready(function() {
+			var newVisitor = isNewVisitor(); // 如果是新访客
+			if(newVisitor === true) {
+				// 动画弹出消息框
+				//alert('您是新用户！');
+				
+				
+				// 标记：已经向该访客弹出过消息。1天之内不要再弹
+				setCookie("gznotes-visited", "true", 1);
+			}
+		});
+		function isNewVisitor() {
+			// 从cookie读取“已经向访客提示过消息”的标志位
+			var flg = getCookie("gznotes-visited");
+			if(flg === "") {
+				return true;
+			} else {
+				return false;
+			}
+		}
+		// 写字段到cookie
+		function setCookie(cname, cvalue, exdays) {
+			var d = new Date();
+			d.setTime(d.getTime() + (exdays * 24 * 60 * 60 * 1000));
+			var expires = "expires=" + d.toUTCString();
+			document.cookie = cname + "=" + cvalue + "; " + expires + ";path=/";
+		}
+		// 读cookie
+		function getCookie(cname) {
+			var name = cname + "=";
+			var ca = document.cookie.split(';');
+			for(var i = 0; i < ca.length; i++) {
+				var c = ca[i];
+				while(c.charAt(0) == ' ') c = c.substring(1);
+				if(c.indexOf(name) == 0) return c.substring(name.length, c.length);
+			}
+			return "";
+		}
+	});
+</script>
+
+</section>
+		<!-- wrapper -->
+		<div class="wrapper">
+			<!-- banenr -->
+			<div class="banner">
+				<div class="swiper">
+					<div class="swiper-wrapper">
+						</div>
+					<div class="swiper-button-box">
+						<div class="container">
+							<div class="swiper-button-prev"></div>
+							<div class="swiper-button-next"></div>
+						</div>						
+					</div>					
+				</div>
+			</div>
+			<!-- 主体内容 -->
+			<div class="inside-main">
+				<div class="index-bg" style="background: url('plug-in/0kinglink/images/line.png') no-repeat center top;background-size: 100%;"></div>
+				<div class="container">
+					<!-- breadcrumb -->
+					<ul class="breadcrumb fadein-bottom wow">
+					    <li class="breadcrumb-item"><a href="/">首页</a></li>
+					    <li class="breadcrumb-item"><a href="index.do?about">关于我们</a></li>
+					    <li class="breadcrumb-item"><a href="index.do?news&newsTypeId=2">最新公告</a></li>
+					    <li class="breadcrumb-item active">详情</li>
+					</ul>
+					<!-- title -->
+					<div class="InfoTitle news-infotitle fadein-bottom wow">
+						<div class="h2">上海野生动物园将于2026年3月1日启用优化调整的新票务方案</div>
+						<div class="date">发布时间：2025-08-25</div>
+					</div>
+					<!-- 内容 -->
+					<div class="InfoContent fadein-bottom wow"><!-- 富文本 -->
+						<section data-role="paragraph" class="_135editor">
+	<p style="text-align:center;" align="center">
+		<strong><span style=";font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">上海野生动物园将于</span><span style="font-family:仿宋;" >2026年</span></span></strong><strong><span style=";font-size:19px;font-family:仿宋;">3</span></strong><strong><span style=";font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">月</span></span></strong><strong><span style=";font-size:19px;font-family:仿宋;">1日</span></strong><strong><span style=";font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">启用优化调整的新票务方案</span></span></strong>
+	</p>
+	<p>
+		<span style=";font-size:19px;font-family:仿宋;"> </span>
+	</p>
+	<p>
+		<span style=";font-size:20px;font-family:仿宋;"><span style="font-family:仿宋;">亲爱的游客朋友们：</span></span>
+	</p>
+	<p style="text-indent:40px">
+		<span style=";font-size:20px;font-family:仿宋;"><span style="font-family:仿宋;">上海野生动物园始终致力于满足游客多元化游园需求，持续开发创新产品，升级服务体验，打造沉浸式游园新生态。近年来，园区先后推出车入区、老虎餐厅、棕熊水世界、鳄鱼滩、浣熊展区、小熊猫展区、卡皮巴拉乐园等特色项目，全方位为游客提供高品质游园服务。</span></span>
+	</p>
+	<p style="text-indent:40px">
+		<span style=";font-size:20px;font-family:仿宋;"><span style="font-family:仿宋;">为进一步提升园区服务能级，打造更具吸引力的游园产品，经过深入的市场调研和科学规划，我园</span></span><span style=";font-size:20px;font-family:仿宋;"><span style="font-family:仿宋;">将</span></span><span style=";font-size:20px;font-family:仿宋;"><span style="font-family:仿宋;">对票务方案进行优化调整。</span>          </span>
+	</p>
+	<p style="text-indent:40px">
+		<span style=";font-size:20px;font-family:仿宋;"><span style="font-family:仿宋;">新票务方案将于</span><span style="font-family:仿宋;">2026年</span></span><span style=";font-size:20px;font-family:仿宋;">3</span><span style=";font-size:20px;font-family:仿宋;"><span style="font-family:仿宋;">月</span></span><span style=";font-size:20px;font-family:仿宋;">1</span><span style=";font-size:20px;font-family:仿宋;"><span style="font-family:仿宋;">日起正式实行。具体如下</span><span style="font-family:仿宋;">:</span></span>
+	</p>
+	<p style="text-indent:40px">
+		<span style=";font-size:20px;font-family:仿宋;"><span style="font-family:仿宋;">一、单日成人门票价格调整为</span><span style="font-family:仿宋;">190元/人。</span></span>
+	</p>
+	<p style="text-indent:40px">
+		<span style=";font-size:20px;font-family:仿宋;"><span style="font-family:仿宋;">二、免票、优惠政策不作调整，即：</span></span>
+	</p>
+	<p style="text-indent:40px">
+		<span style=";font-size:20px;font-family:仿宋;"><span style="font-family:仿宋;">（一）对</span><span style="font-family:仿宋;">6周岁（含）或身高1.3米（含）以下儿童享受免票入园；</span></span>
+	</p>
+	<p style="text-indent:40px">
+		<span style=";font-size:20px;font-family:仿宋;"><span style="font-family:仿宋;">（二）对持现役军官证、现役士兵证、离休干部证、文职证、军队离退休证、武装警察部队警官证、革命军人伤残证、革命烈士家属证、残疾证、消防员证等有效证件享受免票入园；</span></span>
+	</p>
+	<p style="text-indent:40px">
+		<span style=";font-size:20px;font-family:仿宋;"><span style="font-family:仿宋;">（三）对</span></span><span style=";font-size:20px;font-family:仿宋;">6</span><span style=";font-size:20px;font-family:仿宋;"><span style="font-family:仿宋;">周岁（不含）</span><span style="font-family:仿宋;">-1</span></span><span style=";font-size:20px;font-family:仿宋;">8</span><span style=";font-size:20px;font-family:仿宋;"><span style="font-family:仿宋;">周岁（含）未成年人、全日制大学本科及以下学历学生凭本人有效证件享受门票五折优惠；</span></span>
+	</p>
+	<p style="text-indent:40px">
+		<span style=";font-size:20px;font-family:仿宋;"><span style="font-family:仿宋;">（四）对</span><span style="font-family:仿宋;">60周岁（含）至64周岁老人享受门票九折优惠;</span></span>
+	</p>
+	<p style="text-indent:40px">
+		<span style=";font-size:20px;font-family:仿宋;"><span style="font-family:仿宋;">（五）对</span><span style="font-family:仿宋;">65周岁（含）以上老人享受门票五折优惠。</span></span>
+	</p>
+	<p style="text-indent:40px">
+		<span style=";font-size:20px;font-family:仿宋;"><span style="font-family:仿宋;">此外，为优化游客体验，</span><span style="font-family:仿宋;">202</span></span><span style=";font-size:20px;font-family:仿宋;">6</span><span style=";font-size:20px;font-family:仿宋;"><span style="font-family:仿宋;">年</span></span><span style=";font-size:20px;font-family:仿宋;">3</span><span style=";font-size:20px;font-family:仿宋;"><span style="font-family:仿宋;">月</span></span><span style=";font-size:20px;font-family:仿宋;">1</span><span style=";font-size:20px;font-family:仿宋;"><span style="font-family:仿宋;">日起，园内摩天轮、家庭过山车、环游世界、豪华转马、自控飞机、桑巴塔、海盗船、碰碰车、海底救援队、遥控船、恐龙滑滑车、骑乘恐龙共</span><span style="font-family:仿宋;">12项原有收费游乐项目将免费开放。</span></span>
+	</p>
+	<p style="text-indent:40px">
+		<span style=";font-size:20px;font-family:仿宋;"> </span>
+	</p>
+	<p style="text-align:center;" align="center">
+		<span style=";font-size:21px;font-family:黑体;"> </span><span style=";font-size:21px;font-family:黑体;"> <span style="font-family:黑体;">新票务方案</span></span>
+	</p>
+	<table cellspacing="0" width="100%">
+		<tbody>
+			<tr style="height:38px" class="firstRow">
+				<td valign="center" style="border-width: 1px; border-style: solid; border-color: #000000;padding:5px 10px;">
+					<p style=";vertical-align:middle;text-align:center;" align="center">
+						<strong><span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;"><strong>类别</strong></span></span></strong>
+					</p>
+				</td>
+				<td valign="center" style="border-left: none; border-right: 1px solid #000000; border-top: 1px solid #000000; border-bottom: 1px solid #000000;padding:5px 10px;">
+					<p style=";vertical-align:middle;text-align:center;" align="center">
+						<strong><span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;"><strong>类型</strong></span></span></strong>
+					</p>
+				</td>
+				<td valign="center" style="border-left: none; border-right: 1px solid #000000; border-top: 1px solid #000000; border-bottom: 1px solid #000000;padding:5px 10px;">
+					<p style=";vertical-align:middle;text-align:center;" align="center">
+						<strong><span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;"><strong>调整价（元）</strong></span></span></strong>
+					</p>
+				</td>
+			</tr>
+			<tr style="height:38px">
+				<td valign="center" rowspan="4" style="border-left: 1px solid #000000; border-right: 1px solid #000000; border-top: none; border-bottom: 1px solid #000000;padding:5px 10px;">
+					<p style=";vertical-align:middle;text-align:center;" align="center">
+						<span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">门票</span></span>
+					</p>
+				</td>
+				<td valign="center" style="border-left: none; border-right: 1px solid #000000; border-top: none; border-bottom: 1px solid #000000;padding:5px 10px;">
+					<p style=";vertical-align:middle;text-align:center;" align="center">
+						<span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">成人</span></span>
+					</p>
+				</td>
+				<td valign="center" style="border-left: none; border-right: 1px solid #000000; border-top: none; border-bottom: 1px solid #000000;padding:5px 10px;">
+					<p style=";vertical-align:middle;text-align:center;" align="center">
+						<span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">190</span></span>
+					</p>
+				</td>
+			</tr>
+			<tr style="height:38px">
+				<td valign="center" style="border-left: none; border-right: 1px solid #000000; border-top: none; border-bottom: 1px solid #000000;padding:5px 10px;">
+					<p style=";vertical-align:middle;text-align:center;" align="center">
+						<span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">6</span></span><span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">周岁（</span></span><span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">不</span></span><span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">含）</span><span style="font-family:仿宋;">-1</span></span><span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">8</span></span><span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">周岁（含）未成年人</span></span><span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">、</span></span><span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">学生</span></span>
+					</p>
+				</td>
+				<td valign="center" style="border-left: none; border-right: 1px solid #000000; border-top: none; border-bottom: 1px solid #000000;padding:5px 10px;">
+					<p style=";vertical-align:middle;text-align:center;" align="center">
+						<span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">95</span></span>
+					</p>
+				</td>
+			</tr>
+			<tr style="height:38px">
+				<td valign="center" style="border-left: none; border-right: 1px solid #000000; border-top: none; border-bottom: 1px solid #000000;padding:5px 10px;">
+					<p style=";vertical-align:middle;text-align:center;" align="center">
+						<span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">60-64周岁老人</span></span>
+					</p>
+				</td>
+				<td valign="center" style="border-left: none; border-right: 1px solid #000000; border-top: none; border-bottom: 1px solid #000000;padding:5px 10px;">
+					<p style=";vertical-align:middle;text-align:center;" align="center">
+						<span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">171</span></span>
+					</p>
+				</td>
+			</tr>
+			<tr style="height:38px">
+				<td valign="center" style="border-left: none; border-right: 1px solid #000000; border-top: none; border-bottom: 1px solid #000000;padding:5px 10px;">
+					<p style=";vertical-align:middle;text-align:center;" align="center">
+						<span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">65周岁及以上老人</span></span>
+					</p>
+				</td>
+				<td valign="center" style="border-left: none; border-right: 1px solid #000000; border-top: none; border-bottom: 1px solid #000000;padding:5px 10px;">
+					<p style=";vertical-align:middle;text-align:center;" align="center">
+						<span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">95</span></span>
+					</p>
+				</td>
+			</tr>
+			<tr style="height:38px">
+				<td valign="center" rowspan="4" style="border-left: 1px solid #000000; border-right: 1px solid #000000; border-top: none; border-bottom: 1px solid #000000;padding:5px 10px;">
+					<p style=";vertical-align:middle;text-align:center;" align="center">
+						<span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">年卡</span></span>
+					</p>
+				</td>
+				<td valign="center" style="border-left: none; border-right: 1px solid #000000; border-top: none; border-bottom: 1px solid #000000;padding:5px 10px;">
+					<p style=";vertical-align:middle;text-align:center;" align="center">
+						<span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">个人年卡</span></span>
+					</p>
+				</td>
+				<td valign="center" style="border-left: none; border-right: 1px solid #000000; border-top: none; border-bottom: 1px solid #000000;padding:5px 10px;">
+					<p style=";vertical-align:middle;text-align:center;" align="center">
+						<span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">768</span></span>
+					</p>
+				</td>
+			</tr>
+			<tr style="height:38px">
+				<td valign="center" style="border-left: none; border-right: 1px solid #000000; border-top: none; border-bottom: 1px solid #000000;padding:5px 10px;">
+					<p style=";vertical-align:middle;text-align:center;" align="center">
+						<span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">家庭年卡（</span><span style="font-family:仿宋;">2大1小）</span></span>
+					</p>
+				</td>
+				<td valign="center" style="border-left: none; border-right: 1px solid #000000; border-top: none; border-bottom: 1px solid #000000;padding:5px 10px;">
+					<p style=";vertical-align:middle;text-align:center;" align="center">
+						<span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">1488</span></span>
+					</p>
+				</td>
+			</tr>
+			<tr style="height:38px">
+				<td valign="center" style="border-left: none; border-right: 1px solid #000000; border-top: none; border-bottom: 1px solid #000000;padding:5px 10px;">
+					<p style=";vertical-align:middle;text-align:center;" align="center">
+						<span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">家庭年卡（</span><span style="font-family:仿宋;">2大2小）</span></span>
+					</p>
+				</td>
+				<td valign="center" style="border-left: none; border-right: 1px solid #000000; border-top: none; border-bottom: 1px solid #000000;padding:5px 10px;">
+					<p style=";vertical-align:middle;text-align:center;" align="center">
+						<span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">1688</span></span>
+					</p>
+				</td>
+			</tr>
+			<tr style="height:38px">
+				<td valign="center" style="border-left: none; border-right: 1px solid #000000; border-top: none; border-bottom: 1px solid #000000;padding:5px 10px;">
+					<p style=";vertical-align:middle;text-align:center;" align="center">
+						<span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">学生</span><span style="font-family:仿宋;">/老人年卡</span></span>
+					</p>
+				</td>
+				<td valign="center" style="border-left: none; border-right: 1px solid #000000; border-top: none; border-bottom: 1px solid #000000;padding:5px 10px;">
+					<p style=";vertical-align:middle;text-align:center;" align="center">
+						<span style="font-size:19px;font-family:仿宋;"><span style="font-family:仿宋;">458</span></span>
+					</p>
+				</td>
+			</tr>
+		</tbody>
+	</table>
+	<p>
+		<span style=";font-size:20px;font-family:仿宋;"> </span>
+	</p>
+	<p style="text-align:right;" align="right">
+		<span style=";font-size:20px;font-family:仿宋;"> </span><span style="font-size: 20px; text-indent: 380px; caret-color: red;font-family:仿宋;">上海野生动物园</span>
+	</p>
+	<p style="text-align:right;" align="right">
+		<span style="text-indent: 40px; caret-color: red; font-size: 20px;font-family:仿宋;">2025年</span><span style="text-indent: 40px; caret-color: red; font-size: 20px;font-family:仿宋;">8</span><span style="text-indent: 40px; caret-color: red; font-size: 20px;font-family:仿宋;">月</span><span style="text-indent: 40px; caret-color: red; font-size: 20px;font-family:仿宋;">25</span><span style="text-indent: 40px; caret-color: red; font-size: 20px;font-family:仿宋;">日</span>
+	</p>
+	<p>
+		<br/>
+	</p>
+</section></div>
+					<!-- 返回 -->
+					<div class="go-back fadein-bottom wow">
+						<a href="javascript:history.go(-1)">返回</a>
+					</div>
+					<!-- 上/下一条 -->
+					<div class="info-previous-next fadein-bottom wow"><!-- 上/下一条无内容时显示span -->
+						<div class="info-previous">
+							<a href="index.do?newsDetail&id=4799">上一条：关于上海野生动物园葵花鹦鹉“小白”的情况声明</a>
+							<!-- <span>上一条：无</span> -->
+						</div>
+						<div class="info-next">
+							<a href="index.do?newsDetail&id=4828">下一条：招标公告</a>
+							<!-- <span>下一条：无</span> -->
+						</div>						
+					</div>
+				</div>
+			</div>
+		</div>
+		<section class="footer"><div class="container">
+	<div class="foot-list">
+		<div class="foot-logo column fadein-left wow"><img src="plug-in/0kinglink/images/newLogoNo.png"></div>
+		<div class="foot-contact column fadein-bottom wow">
+			<p>地址：上海市浦东新区南六公路178号</p>
+			<p>电话：021-58036000</p>
+		</div>
+		<div class="foot-img column fadein-right wow">
+			<div class="item">
+				<img src="img/server/upload/img/photosucai/20260409/dingyuehao_1775701424088.jpg" alt="订阅号">
+				<span>订阅号</span>
+			</div>
+			<div class="item">
+				<img src="img/server/upload/img/photosucai/20260409/fuwuhao_1775701417377.jpg" alt="服务号">
+				<span>服务号</span>
+			</div>
+			
+			<div class="item">
+				<img src="img/server/upload/img/photosucai/20220816/app_1660633700262.jpg" alt="上野APP">
+				<span>上野APP</span>
+			</div>
+		</div>
+	</div>	
+</div>
+<div class="copyright fadein-bottom wow">
+	<div class="container">
+		上海野生动物园&nbsp;&nbsp;所有版权 2022&nbsp;&nbsp;
+		<a href="https://beian.miit.gov.cn" target="_blank">沪ICP备11033101号-2</a>&nbsp;&nbsp;
+		<a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31011502005084&token=34f532b3-128f-46e3-b6f2-5a083eac1367" target="_blank"><img src="/plug-in/0kinglink/images/0.png" alt="">沪公网安备 31011502005084号</a>
+	</div>
+</div>
+<link rel="stylesheet" href="plug-in/0kinglink/css/animated.css">
+<script src="plug-in/0kinglink/js/wow.min.js" type="text/javascript" charset="utf-8"></script>
+<script type="text/javascript">
+	$(function(){
+		// wow init 滚动动画
+		if (!(/msie [6|7|8|9]/i.test(navigator.userAgent))) {
+			new WOW().init();
+		};
+	});
+</script></section>
+	</body>
+	<script type="text/javascript">
+		$('.header .navbar-nav>.nav-item:eq(6)').addClass('active');
+		// banner
+		var swiperBanner = new Swiper(".banner .swiper", {
+			watchOverflow: true,
+			speed: 800,
+			autoplay: {
+				delay: 5000,
+				stopOnLastSlide: false,
+				disableOnInteraction: false,
+			},
+			//autoplay:false,
+			loop: false,
+			navigation: {
+				nextEl: ".banner .swiper-button-next",
+				prevEl: ".banner .swiper-button-prev",
+			},
+			observer: true,
+			observeParents: true,
+		});
+	</script>
+</html>

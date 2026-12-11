@@ -1,0 +1,32 @@
+id,institution,institution_type,city,country,country_code,continent,url
+dublin-zoo,Dublin Zoo,zoo,Dublin,Ireland,IE,Europe,https://www.dublinzoo.ie/plan-your-visit/ticket-prices/
+taronga-sydney,Taronga Zoo Sydney,zoo,Sydney,Australia,AU,Oceania,https://www.taronga.org.au/sydney-zoo/plan/visitor-information/ticket-prices
+taronga-dubbo,Taronga Western Plains Zoo,zoo,Dubbo,Australia,AU,Oceania,https://www.taronga.org.au/dubbo-zoo/plan/visitor-information/ticket-prices
+zoo-leipzig,Zoo Leipzig,zoo,Leipzig,Germany,DE,Europe,https://www.zoo-leipzig.de/zoobesuch-planen/preise-tickets/
+zoo-dresden,Zoo Dresden,zoo,Dresden,Germany,DE,Europe,https://www.zoo-dresden.de/besuch-planen/preise/
+zoo-krefeld,Zoo Krefeld,zoo,Krefeld,Germany,DE,Europe,https://www.zookrefeld.de/tageskarten
+zoo-eberswalde,Zoo Eberswalde,zoo,Eberswalde,Germany,DE,Europe,https://zoo.eberswalde.de/de/zoobesuch/preise-tickets/
+hagenbeck,Tierpark Hagenbeck,zoo,Hamburg,Germany,DE,Europe,https://shop.hagenbeck.de/en/article/91
+zoo-duisburg,Zoo Duisburg,zoo,Duisburg,Germany,DE,Europe,https://shop.zoo-duisburg.de/article/111
+budapest-zoo,Budapest Zoo,zoo,Budapest,Hungary,HU,Europe,https://zoobudapest.com/en/tickets-and-passes/prices/
+zoo-praha,Zoo Praha,zoo,Prague,Czechia,CZ,Europe,https://www.zoopraha.cz/navsteva/vstupne
+praha-annual,Zoo Praha,zoo,Prague,Czechia,CZ,Europe,https://eshop.zoopraha.cz/rocni-vstupenka-rodinna.html
+jerusalem-zoo,Jerusalem Biblical Zoo,zoo,Jerusalem,Israel,IL,Asia,https://www.jerusalemzoo.org.il/en/info/tickets
+lner,LNER,railway,London,United Kingdom,GB,Europe,https://www.lner.co.uk/tickets/offers-and-discounts/family-singles/
+irish-rail,Irish Rail,railway,Dublin,Ireland,IE,Europe,https://www.irishrail.ie/en-ie/rail-fares-and-tickets/family-travel-by-rail
+national-rail-fya,National Rail Family Ticket,railway,United Kingdom,United Kingdom,GB,Europe,https://www.nationalrail.co.uk/ticket-types/tickets/fya/
+bk-railway,Bo'ness and Kinneil Railway,railway,Bo'ness,United Kingdom,GB,Europe,https://www.bkrailway.com/plan
+cite-du-train,Cité du Train,museum,Mulhouse,France,FR,Europe,https://www.citedutrain.com/infos-pratiques/tarifs2026
+motat,MOTAT,museum,Auckland,New Zealand,NZ,Oceania,https://www.motat.nz/legal/motat-online-tickets-terms-and-conditions/
+ueno,Ueno Zoo,zoo,Tokyo,Japan,JP,Asia,https://www.tokyo-zoo.net/ueno/visitor-info/tickets/
+bronx-zoo,Bronx Zoo,zoo,New York,United States,US,Americas,https://bronxzoo.com/plan-your-visit/hours-and-rates
+auckland-zoo,Auckland Zoo,zoo,Auckland,New Zealand,NZ,Oceania,https://www.aucklandzoo.co.nz/tickets
+chester-zoo,Chester Zoo,zoo,Chester,United Kingdom,GB,Europe,https://www.chesterzoo.org/tickets-membership-experiences/plan-your-visit
+melbourne-zoo,Melbourne Zoo,zoo,Melbourne,Australia,AU,Oceania,https://www.zoo.org.au/melbourne/whats-on/events/entry
+ocean-park,Ocean Park Hong Kong,theme_park,Hong Kong,China,HK,Asia,https://www.oceanpark.com.hk/sc/ticket-offer/admission-ticket-special-offers
+beijing-zoo,Beijing Zoo,zoo,Beijing,China,CN,Asia,https://www.bjzoo.com.cn/
+qinling-zoo,Qinling Wildlife Park,zoo,Xi'an,China,CN,Asia,https://www.xianzoo.com/
+shanghai-wild,Shanghai Wild Animal Park,zoo,Shanghai,China,CN,Asia,https://www.swap-shendi.com/index.do?id=4821&newsDetail=
+sao-paulo-zoo,São Paulo Zoo,zoo,São Paulo,Brazil,BR,Americas,https://www.zoologico.com.br/en/tickets
+art-zoo,Art Zoo Museum,museum,Amsterdam,Netherlands,NL,Europe,https://www.artzoo.com/en/museum-visit
+buinzoo,Buinzoo,zoo,Buin,Chile,CL,Americas,https://www.buinzoo.cl/en/planifica-tu-visita/preguntas-frecuentes/
